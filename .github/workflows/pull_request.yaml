@@ -23,5 +23,5 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: ./.github/actions/setup-flutter
-      - run: dart run build_runner build
+      - run: dart run build_version@ --output lib/_version.dart
       - run: flutter test
